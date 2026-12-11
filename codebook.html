@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Codebook for the Skopos-theoretical study of Lionel Giles's English translation of The Art of War.">
+  <title>Codebook | The Art of War Bilingual Corpus</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-skopos4">
+  <script type="module" src="./assets/app.js?v=20261210-skopos4"></script>
+</head>
+<body data-page="document" data-title-key="codebookTitle">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="./index.html" aria-label="The Art of War corpus home" data-i18n-aria-label="brandHome">
+      <span class="seal" aria-hidden="true">孫</span>
+      <span>
+        <strong data-i18n="brandTitle">The Art of War</strong>
+        <small data-i18n="brandSubtitle">Bilingual Corpus</small>
+      </span>
+    </a>
+    <nav aria-label="Primary navigation" data-i18n-aria-label="primaryNav">
+      <a href="./index.html" data-i18n="navOverview">Overview</a>
+      <a href="./search.html" data-i18n="navExplore">Explore corpus</a>
+      <a href="./codebook.html" aria-current="page" data-i18n="navCodebook">Codebook</a>
+      <a href="./report.html" data-i18n="navReport">Learning Report</a>
+      <a href="./ai-use.html" data-i18n="navAi">AI Use Declaration</a>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh-Hant">繁中</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="document-main">
+    <section class="document-hero">
+      <div>
+        <p class="document-kicker" data-i18n="codebookHeroKicker">Codebook · project classification</p>
+        <h1 class="document-title" data-i18n="codebookHeroTitle">How the corpus is coded</h1>
+        <p class="document-lede" data-i18n="codebookHeroLede">
+          The four categories describe the dominant military function of a
+          source passage. They are analytical categories for this Skopos study,
+          not part-of-speech labels and not categories quoted directly from
+          Skopos theory.
+        </p>
+      </div>
+      <div class="document-facts" aria-label="Corpus facts">
+        <div class="document-fact">
+          <strong data-corpus-entry-count>547</strong>
+          <span data-i18n="factEntries">corpus entries</span>
+        </div>
+        <div class="document-fact">
+          <strong data-corpus-checked-count>62</strong>
+          <span data-i18n="factHumanChecked">human checked</span>
+        </div>
+        <div class="document-fact">
+          <strong>4</strong>
+          <span data-i18n="factCategories">functional categories</span>
+        </div>
+      </div>
+    </section>
+
+    <div data-lang-content="en">
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div>
+            <h2>The coding unit and decision rule</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The coding unit is the bilingual passage stored with one Chinese
+            term and its Giles English rendering. A passage receives one of the
+            four categories according to its <strong>dominant strategic
+            function</strong>, rather than the isolated dictionary meaning of
+            one word. When two functions compete, the function that explains
+            why the passage appears in the argument takes priority.
+          </p>
+          <p>
+            The separate <code>direct</code>, <code>expanded</code>, and
+            <code>explanatory</code> profiles are derived measurements based on
+            the number of English words in <code>term_en</code>. They are not
+            additional corpus categories and do not claim that Giles followed a
+            conscious procedure of “expansion.”
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div>
+            <h2>Four functional categories</h2>
+          </div>
+        </div>
+
+        <div class="codebook-grid">
+          <article class="codebook-entry offensive">
+            <header>
+              <h3>Offensive Operations</h3>
+              <span class="codebook-count" data-category-count="Offensive Operations">84</span>
+            </header>
+            <div class="codebook-field">
+              <h4>Definition</h4>
+              <p>Passages whose dominant function is attacking, seizing, besieging, damaging, destroying, or forcing submission.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Theory source</h4>
+              <p>Skopos rule and fidelity tension, framed through Vermeer’s Skopos theory, Reiss and Vermeer’s functional orientation, and Nord’s purpose-and-loyalty account.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Decision rule</h4>
+              <p>Code as offensive when the passage’s main point is imposing force or breaking enemy capability. If movement merely supports that aim, use Military Manoeuvres; if calculation selects the aim, use Strategic Planning and Intelligence.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Positive example</h4>
+              <div class="codebook-example">
+                <strong>Entry 47 · 先奪 · “Begin by seizing”</strong>
+                <div class="source-quote">「先奪其所愛，</div>
+                <div class="target-quote">“Begin by seizing something which your opponent holds dear;”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>Negative example</h4>
+              <div class="codebook-example">
+                <strong>Entry 4 · 不敗 · “makes defeat impossible”</strong>
+                <div class="source-quote">立于不敗之地，</div>
+                <div class="target-quote">“puts himself into a position which makes defeat impossible,”</div>
+              </div>
+              <p>This is coded as defensive because the dominant function is preserving one’s own force.</p>
+            </div>
+            <div class="boundary-case">
+              <h4>Boundary case</h4>
+              <p><strong>Entry 3 · 不戰 · “without fighting”:</strong> no battle occurs, but the passage still concerns forcing the enemy to submit. Its coercive goal, not the absence of fighting, determines the offensive code.</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry defensive">
+            <header>
+              <h3>Defensive Operations</h3>
+              <span class="codebook-count" data-category-count="Defensive Operations">52</span>
+            </header>
+            <div class="codebook-field">
+              <h4>Definition</h4>
+              <p>Passages whose dominant function is preserving forces, readiness, security, avoidance, resistance, or defensive positioning.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Theory source</h4>
+              <p>The coherence rule: the translation must make the defensive logic intelligible to the target reader, even when Giles renders a compact Chinese expression with a longer English explanation.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Decision rule</h4>
+              <p>Code as defensive when survival, protection, or the prevention of defeat organizes the passage. A concrete movement still belongs to Military Manoeuvres when movement itself is the main subject.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Positive example</h4>
+              <div class="codebook-example">
+                <strong>Entry 4 · 不敗 · “makes defeat impossible”</strong>
+                <div class="source-quote">立于不敗之地，</div>
+                <div class="target-quote">“puts himself into a position which makes defeat impossible,”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>Negative example</h4>
+              <div class="codebook-example">
+                <strong>Entry 47 · 先奪 · “Begin by seizing”</strong>
+                <div class="source-quote">「先奪其所愛，</div>
+                <div class="target-quote">“Begin by seizing something which your opponent holds dear;”</div>
+              </div>
+              <p>This is offensive because the passage directs action against what the enemy values.</p>
+            </div>
+            <div class="boundary-case">
+              <h4>Boundary case</h4>
+              <p><strong>Entry 113 · 守 · “avoid”:</strong> “avoid” is not inherently a defence word, but here avoidance preserves a weaker force. The context, not the English lemma, determines the defensive code.</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry manoeuvres">
+            <header>
+              <h3>Military Manoeuvres</h3>
+              <span class="codebook-count" data-category-count="Military Manoeuvres">195</span>
+            </header>
+            <div class="codebook-field">
+              <h4>Definition</h4>
+              <p>Passages whose dominant function is movement, terrain, formations, camps, signals, positioning, or the management of battlefield conditions.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Theory source</h4>
+              <p>Reiss and Vermeer’s text-type and function orientation, together with the Skopos rule: conventional military actions may require culturally explicit English wording to remain actionable.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Decision rule</h4>
+              <p>Code as manoeuvre when the passage explains how forces move or are arranged. Do not choose this category merely because a verb describes motion; retain the overall operational purpose.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Positive example</h4>
+              <div class="codebook-example">
+                <strong>Entry 1 · 不動 · “Move not”</strong>
+                <div class="source-quote">非利不動，</div>
+                <div class="target-quote">“Move not unless you see an advantage;”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>Negative example</h4>
+              <div class="codebook-example">
+                <strong>Entry 3 · 不戰 · “without fighting”</strong>
+                <div class="source-quote">不戰而屈人之兵，善之善者也。</div>
+                <div class="target-quote">“supreme excellence consists in breaking the enemy's resistance without fighting.”</div>
+              </div>
+              <p>This belongs to Offensive Operations because the passage’s purpose is coercive success, not battlefield movement.</p>
+            </div>
+            <div class="boundary-case">
+              <h4>Boundary case</h4>
+              <p><strong>Entry 30 · 佯北 · “simulates flight”:</strong> the action looks like retreat, but the passage treats deceptive movement as a battlefield condition. It is therefore a manoeuvre rather than a defensive operation.</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry strategic">
+            <header>
+              <h3>Strategic Planning and Intelligence</h3>
+              <span class="codebook-count" data-category-count="Strategic Planning and Intelligence">216</span>
+            </header>
+            <div class="codebook-field">
+              <h4>Definition</h4>
+              <p>Passages whose dominant function is calculation, command, planning, deception, knowledge, forecasting, or espionage.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Theory source</h4>
+              <p>Nord’s translation brief and Skopos theory’s emphasis on purpose. Explanatory English wording can support a reader-oriented brief while exposing where source terms lack a simple one-to-one equivalent.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Decision rule</h4>
+              <p>Code as strategic when knowledge, calculation, or command organizes the passage. If the passage mainly describes execution on the ground, prefer Military Manoeuvres or Offensive/Defensive Operations.</p>
+            </div>
+            <div class="codebook-field">
+              <h4>Positive example</h4>
+              <div class="codebook-example">
+                <strong>Entry 68 · 勝 · “victory”</strong>
+                <div class="source-quote">吾以此知勝負矣。</div>
+                <div class="target-quote">“By means of these seven considerations I can forecast victory or defeat.”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>Negative example</h4>
+              <div class="codebook-example">
+                <strong>Entry 1 · 不動 · “Move not”</strong>
+                <div class="source-quote">非利不動，</div>
+                <div class="target-quote">“Move not unless you see an advantage;”</div>
+              </div>
+              <p>This is coded as Military Manoeuvres because the passage regulates movement, even though strategic judgement precedes it.</p>
+            </div>
+            <div class="boundary-case">
+              <h4>Boundary case</h4>
+              <p><strong>Entry 58 · 前後不相及 · “drive a wedge”:</strong> the wording is concrete, but it names a planned disruption of enemy coordination. The dominant planning function keeps it in Strategic Planning and Intelligence.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div>
+            <h2>Translation-method and purpose codes</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The corpus did not originally contain a translation-method field.
+            The method labels below are derived analytical codes applied to each
+            existing <code>term_zh</code>–<code>term_en</code> pair. They make
+            the comparison auditable, but they are not claims about Giles’s
+            private intention and not a quality ranking.
+          </p>
+          <div class="report-table-wrap">
+          <table class="report-table">
+            <thead><tr><th>Method</th><th>Operational rule</th><th>Records</th></tr></thead>
+            <tbody>
+              <tr><td>Literal Translation</td><td>One English lexical word.</td><td>266</td></tr>
+              <tr><td>Free Translation</td><td>Remaining multiword rendering not matched by a more specific code.</td><td>222</td></tr>
+              <tr><td>Explicitation</td><td>Five or more English words.</td><td>34</td></tr>
+              <tr><td>Paraphrase</td><td>Two to four words containing a relational cue such as “makes,” “prevents,” “means,” or “is called.”</td><td>15</td></tr>
+              <tr><td>Adaptation</td><td>Idiom-like rendering in a limited, documented phrase list, including “drive a wedge,” “stand by,” and “take advantage.”</td><td>10</td></tr>
+              <tr><td>Omission</td><td>No explicit English counterpart in <code>term_en</code>.</td><td>0</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>
+            Purposes are assigned through a second crosswalk: literal →
+            terminological precision; explicitation, adaptation, and omission →
+            reader-oriented clarification; free or paraphrased strategic
+            records → strategic explanation; and other free or paraphrased
+            records → operational guidance. The treemap and Sankey diagram
+            therefore visualize an interpretive model of the supplied pairs,
+            not an extra set of translations.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div>
+            <h2>Method and change log</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            Dates were not recorded in the working files, so this log does not
+            invent them. It records the substantive decisions that can be
+            verified from the current repository.
+          </p>
+          <ol class="change-log">
+            <li>The four project categories were fixed and defined by dominant passage function rather than by part of speech.</li>
+            <li>A boundary rule was adopted: movement, attack, preservation, and calculation compete only when the passage lacks one dominant function.</li>
+            <li>The derived rendering profiles were defined by English word count: one word, two to four words, and five or more words.</li>
+            <li>Repeated and over-segmented source-to-target alignments were removed during manual correction. The exact historical count of removed rows is not available and is not estimated here.</li>
+            <li>Human-check status is retained as a separate field; a blank checked field is displayed as not checked and is never inferred.</li>
+          </ol>
+        </div>
+      </section>
+    </div>
+
+    <div data-lang-content="zh-Hant" hidden>
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div>
+            <h2>編碼單位與判斷規則</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            編碼單位是一條雙語段落，包括一個中文詞語與其 Giles 英譯。每條語料依段落的<strong>主要戰略功能</strong>歸入四類之一，而不是依單一詞語的字典義或詞性分類。若多種功能同時出現，以最能解釋該段落在全篇論證中作用的功能為準。
+          </p>
+          <p>
+            <code>direct</code>、<code>expanded</code> 與 <code>explanatory</code> 三種呈現類型是依 <code>term_en</code> 的英文詞數推導出的量度，不是額外語料分類，也不表示 Giles 有意識地採用了名為「擴展」的翻譯程序。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div>
+            <h2>四個功能分類</h2>
+          </div>
+        </div>
+
+        <div class="codebook-grid">
+          <article class="codebook-entry offensive">
+            <header>
+              <h3>攻勢作戰</h3>
+              <span class="codebook-count" data-category-count="Offensive Operations">84</span>
+            </header>
+            <div class="codebook-field">
+              <h4>定義</h4>
+              <p>段落的主要功能為攻擊、奪取、圍困、破壞、毀滅或迫使敵人屈服。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>理論來源</h4>
+              <p>以 Vermeer 的目的論、Reiss 與 Vermeer 的功能導向，以及 Nord 的目的與忠誠觀，考察「目的準則」與「忠實準則」之間的張力。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>判斷規則</h4>
+              <p>若段落核心在於施加武力或破壞敵方能力，歸為攻勢作戰；若移動只是服務於此目的，歸軍事機動；若計算先於目的選擇，歸戰略籌劃與情報。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>正面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 47 · 先奪 · “Begin by seizing”</strong>
+                <div class="source-quote">「先奪其所愛，</div>
+                <div class="target-quote">“Begin by seizing something which your opponent holds dear;”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>反面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 4 · 不敗 · “makes defeat impossible”</strong>
+                <div class="source-quote">立于不敗之地，</div>
+                <div class="target-quote">“puts himself into a position which makes defeat impossible,”</div>
+              </div>
+              <p>此條歸防禦作戰，因主要功能是保存自身力量。</p>
+            </div>
+            <div class="boundary-case">
+              <h4>邊界個案</h4>
+              <p><strong>條目 3 · 不戰 · “without fighting”：</strong>雖未實際交戰，段落仍以迫使敵人屈服為目的。決定分類的是脅迫目標，而非「不戰」的字面。</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry defensive">
+            <header>
+              <h3>防禦作戰</h3>
+              <span class="codebook-count" data-category-count="Defensive Operations">52</span>
+            </header>
+            <div class="codebook-field">
+              <h4>定義</h4>
+              <p>段落的主要功能為保存兵力、戒備、安全、避敵、抵抗或防禦部署。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>理論來源</h4>
+              <p>以「連貫準則」考察防禦邏輯是否能為目標讀者理解；Giles 以較長英文說明壓縮的中文表達時，正是可觀察的語篇現象。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>判斷規則</h4>
+              <p>若生存、保護或避免失敗構成段落主線，歸為防禦作戰；若段落主要在談具體移動，仍可歸軍事機動。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>正面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 4 · 不敗 · “makes defeat impossible”</strong>
+                <div class="source-quote">立于不敗之地，</div>
+                <div class="target-quote">“puts himself into a position which makes defeat impossible,”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>反面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 47 · 先奪 · “Begin by seizing”</strong>
+                <div class="source-quote">「先奪其所愛，</div>
+                <div class="target-quote">“Begin by seizing something which your opponent holds dear;”</div>
+              </div>
+              <p>此條直接命令對敵方珍視之物採取攻勢，故歸攻勢作戰。</p>
+            </div>
+            <div class="boundary-case">
+              <h4>邊界個案</h4>
+              <p><strong>條目 113 · 守 · “avoid”：</strong>“avoid” 本身並非典型防禦詞，但在此語境中，避戰旨在保存較弱兵力；分類取決於上下文，而非英文詞形。</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry manoeuvres">
+            <header>
+              <h3>軍事機動</h3>
+              <span class="codebook-count" data-category-count="Military Manoeuvres">195</span>
+            </header>
+            <div class="codebook-field">
+              <h4>定義</h4>
+              <p>段落的主要功能為行軍、地形、陣形、宿營、號令、位置安排或戰場條件的管理。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>理論來源</h4>
+              <p>以 Reiss 與 Vermeer 的文本類型與功能導向，配合目的準則，觀察常規軍事行動如何需要更明確的英文措辭才能在目標語境中付諸實行。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>判斷規則</h4>
+              <p>若段落說明兵力如何移動或如何布置，歸軍事機動。不可只因動詞表示移動便歸此類，仍須確認其整體作戰功能。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>正面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 1 · 不動 · “Move not”</strong>
+                <div class="source-quote">非利不動，</div>
+                <div class="target-quote">“Move not unless you see an advantage;”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>反面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 3 · 不戰 · “without fighting”</strong>
+                <div class="source-quote">不戰而屈人之兵，善之善者也。</div>
+                <div class="target-quote">“supreme excellence consists in breaking the enemy's resistance without fighting.”</div>
+              </div>
+              <p>此段目的在於迫使敵人屈服，不是說明戰場移動，故歸攻勢作戰。</p>
+            </div>
+            <div class="boundary-case">
+              <h4>邊界個案</h4>
+              <p><strong>條目 30 · 佯北 · “simulates flight”：</strong>表面上是退卻，實為製造戰場條件的欺敵移動，故屬軍事機動而非防禦作戰。</p>
+            </div>
+          </article>
+
+          <article class="codebook-entry strategic">
+            <header>
+              <h3>戰略籌劃與情報</h3>
+              <span class="codebook-count" data-category-count="Strategic Planning and Intelligence">216</span>
+            </header>
+            <div class="codebook-field">
+              <h4>定義</h4>
+              <p>段落的主要功能為計算、統帥、謀劃、欺敵、知識、預測或用間。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>理論來源</h4>
+              <p>以 Nord 的翻譯委託與目的論對翻譯目的的強調為框架；解釋性英文可服務讀者導向的委託，同時顯示中文術語未必存在一對一對應。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>判斷規則</h4>
+              <p>若知識、計算或統帥構成段落主線，歸戰略籌劃與情報；若段落主要在描述地面執行，則優先考慮軍事機動或攻防作戰。</p>
+            </div>
+            <div class="codebook-field">
+              <h4>正面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 68 · 勝 · “victory”</strong>
+                <div class="source-quote">吾以此知勝負矣。</div>
+                <div class="target-quote">“By means of these seven considerations I can forecast victory or defeat.”</div>
+              </div>
+            </div>
+            <div class="codebook-field">
+              <h4>反面例證</h4>
+              <div class="codebook-example">
+                <strong>條目 1 · 不動 · “Move not”</strong>
+                <div class="source-quote">非利不動，</div>
+                <div class="target-quote">“Move not unless you see an advantage;”</div>
+              </div>
+              <p>雖以戰略判斷為前提，段落直接規範行動，故歸軍事機動。</p>
+            </div>
+            <div class="boundary-case">
+              <h4>邊界個案</h4>
+              <p><strong>條目 58 · 前後不相及 · “drive a wedge”：</strong>措辭具體，但其指向的是有計畫地破壞敵方協同。主要籌劃功能使其留在戰略籌劃與情報。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div>
+            <h2>翻譯方法與目的代碼</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            原始語料沒有翻譯方法欄位。下列方法是由現有 <code>term_zh</code>–<code>term_en</code> 詞項配對推導的分析代碼，可使比較可追溯，但不表示 Giles 的私人意圖，也不是翻譯品質排名。
+          </p>
+          <div class="report-table-wrap">
+          <table class="report-table">
+            <thead><tr><th>方法</th><th>操作規則</th><th>記錄數</th></tr></thead>
+            <tbody>
+              <tr><td>直譯</td><td>一個英文詞彙。</td><td>266</td></tr>
+              <tr><td>意譯</td><td>未被其他更具體代碼命中的其餘多詞表達。</td><td>222</td></tr>
+              <tr><td>顯化</td><td>五個或以上英文詞。</td><td>34</td></tr>
+              <tr><td>釋義</td><td>二至四個詞，且含 “makes”、“prevents”、“means” 或 “is called” 等關係標記。</td><td>15</td></tr>
+              <tr><td>改寫</td><td>列入明示習語清單的表達，如 “drive a wedge”、“stand by” 與 “take advantage”。</td><td>10</td></tr>
+              <tr><td>省略</td><td><code>term_en</code> 沒有明確英文對應。</td><td>0</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>
+            翻譯目的由第二層對應表指派：直譯→術語精確；顯化、改寫與省略→讀者導向澄清；戰略分類中的意譯或釋義→戰略說明；其餘意譯或釋義→行動指引。樹狀圖與 Sankey 圖因此呈現的是既有詞項配對的解釋模型，沒有另造譯文。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div>
+            <h2>方法與分類修訂紀錄</h2>
+          </div>
+        </div>
+        <div class="prose-column">
+          <p>
+            工作檔案沒有保存可靠日期，因此本紀錄不補造日期，只列出可由目前版本核實的實質決策。
+          </p>
+          <ol class="change-log">
+            <li>確定四個專案分類，並以段落主要功能而非詞性作為分類依據。</li>
+            <li>建立邊界規則：只有當段落缺少單一主導功能時，才比較移動、攻擊、保存與計算何者更為核心。</li>
+            <li>依英文詞數界定三種推導性的譯法呈現類型：一個詞、二至四個詞、五個詞以上。</li>
+            <li>人工修訂中刪除重複及過度切分的原文—譯文對應；準確的歷史刪除數量並未保留，因此不作估算。</li>
+            <li>人工核對狀態獨立保存；空白欄位在網站中顯示為未核對，絕不由系統推定為已核對。</li>
+          </ol>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerSource">Chinese source text and Lionel Giles translation: Chinese Text Project.</p>
+    <p><a href="https://github.com/SunJiao2004/Sun-Tzu-Corpus" target="_blank" rel="noreferrer" data-i18n="githubRepo">GitHub repository</a></p>
+  </footer>
+</body>
+</html>

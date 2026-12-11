@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learning report for Lionel Giles's English translation of The Art of War: a Skopos-theoretical analysis.">
+  <title>Learning Report | The Art of War Bilingual Corpus</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-skopos4">
+  <script type="module" src="./assets/app.js?v=20261210-skopos4"></script>
+</head>
+<body data-page="document" data-title-key="reportTitle">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="./index.html" aria-label="The Art of War corpus home" data-i18n-aria-label="brandHome">
+      <span class="seal" aria-hidden="true">孫</span>
+      <span>
+        <strong data-i18n="brandTitle">The Art of War</strong>
+        <small data-i18n="brandSubtitle">Bilingual Corpus</small>
+      </span>
+    </a>
+    <nav aria-label="Primary navigation" data-i18n-aria-label="primaryNav">
+      <a href="./index.html" data-i18n="navOverview">Overview</a>
+      <a href="./search.html" data-i18n="navExplore">Explore corpus</a>
+      <a href="./codebook.html" data-i18n="navCodebook">Codebook</a>
+      <a href="./report.html" aria-current="page" data-i18n="navReport">Learning Report</a>
+      <a href="./ai-use.html" data-i18n="navAi">AI Use Declaration</a>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh-Hant">繁中</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="document-main">
+    <section class="document-hero">
+      <div>
+        <p class="document-kicker" data-i18n="reportHeroKicker">Learning report</p>
+        <h1 class="document-title" data-i18n="reportHeroTitle">Lionel Giles’s English Translation of The Art of War: A Skopos-Theoretical Analysis</h1>
+        <p class="document-lede" data-i18n="reportHeroLede">
+          A corpus-based study of how Chinese military terms are rendered into
+          English across four functional categories, with attention to direct,
+          expanded, and explanatory wording.
+        </p>
+      </div>
+      <div class="document-facts" aria-label="Report facts">
+        <div class="document-fact">
+          <strong data-corpus-entry-count>547</strong>
+          <span data-i18n="factAlignedEntries">aligned entries</span>
+        </div>
+        <div class="document-fact">
+          <strong data-corpus-checked-count>62</strong>
+          <span data-i18n="factHumanChecked">human checked</span>
+        </div>
+        <div class="document-fact">
+          <strong>4</strong>
+          <span data-i18n="factQuestions">research questions</span>
+        </div>
+      </div>
+    </section>
+
+    <div data-lang-content="en">
+      <nav class="report-toc" aria-label="Report sections">
+        <a href="#origin">Origin</a>
+        <a href="#background">Background</a>
+        <a href="#gap">Gap</a>
+        <a href="#questions">Questions</a>
+        <a href="#method">Method</a>
+        <a href="#analysis">Analysis</a>
+        <a href="#conclusion">Conclusion</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+
+      <section class="document-section report-section" id="origin">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div><h2>Origin</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The project began with a practical question: how does Lionel Giles’s
+            English translation turn compact Chinese military terms into
+            readable English? To answer it, I built a bilingual corpus from
+            aligned passages of <cite>The Art of War</cite> at the Chinese Text
+            Project. Each record retains the Chinese term, the English term, the
+            source sentence, Giles’s target sentence, a research category, a
+            human-check field, and the URL of the passage used.
+          </p>
+          <p>
+            The final site presents 547 non-empty records. The corpus is
+            curated rather than a probability sample of early twentieth-century
+            translation. Repeated and misaligned entries were corrected during
+            the project; exact historical counts of those corrections were not
+            retained and are not invented here.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="background">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div><h2>Background</h2></div>
+        </div>
+        <div class="doc-grid">
+          <article class="doc-panel">
+            <h3>Skopos theory</h3>
+            <p>
+              Skopos theory treats translation as purposeful action. Vermeer’s
+              Skopos rule asks what a translation is meant to achieve for its
+              target readers; Reiss and Vermeer connect this purpose to text
+              function; Nord adds a concern for the translation brief and
+              loyalty. These ideas provide an interpretive frame for comparing
+              lexical choices without claiming to recover Giles’s private
+              intention.
+            </p>
+          </article>
+          <article class="doc-panel">
+            <h3>Translation method as an analytical code</h3>
+            <p>
+              The corpus contains term pairs but no original
+              <code>translation_method</code> field. The six labels used here
+              are therefore transparent, researcher-derived codes. They support
+              comparison but do not claim that Giles named or consciously
+              followed these procedures.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="gap">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div><h2>Gap</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            Discussions of Giles often quote familiar passages or make general
+            claims about Victorian readability. What is less easy to inspect is
+            a transparent, term-level comparison that (a) shows the Chinese and
+            English in context, (b) separates military-functional categories,
+            and (c) lets a reader trace both one-to-many and many-to-one
+            translation relationships.
+          </p>
+          <p>
+            The project therefore addresses a narrower, verifiable gap: it
+            builds an open static interface in which category-conditioned
+            renderings can be searched, compared, and checked against passage
+            links. It does not claim that no prior scholarship exists.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="questions">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div><h2>Research questions</h2></div>
+        </div>
+        <div class="report-question-grid">
+          <article class="report-question">
+            <span>RQ1</span>
+            <p>What translation purposes are reflected in Giles’s translation across the four categories?</p>
+          </article>
+          <article class="report-question">
+            <span>RQ2</span>
+            <p>How does Giles employ different translation strategies across the four military categories?</p>
+          </article>
+          <article class="report-question">
+            <span>RQ3</span>
+            <p>How do Giles’s lexical choices vary across different military contexts, and how do these choices contribute to the intended purposes of the translation?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="method">
+        <div class="document-section-heading">
+          <span class="document-section-number">05</span>
+          <div><h2>Method</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            I used the 547 records in <code>data/corpus.json</code> without
+            adding translations or examples outside that file. The dataset
+            contains 424 unique Chinese terms and 514 unique English terms.
+            Sixty-two records are marked <code>human_checked = Yes</code>. A
+            blank value is shown as not checked; it is not converted into a
+            positive claim.
+          </p>
+          <div class="report-table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Entries</th>
+                <th>Literal</th>
+                <th>Free</th>
+                <th>Explicitation</th>
+                <th>Paraphrase</th>
+                <th>Adaptation</th>
+                <th>Omission</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Offensive Operations</td><td>84</td><td>49</td><td>27</td><td>5</td><td>1</td><td>2</td><td>0</td></tr>
+              <tr><td>Defensive Operations</td><td>52</td><td>26</td><td>19</td><td>4</td><td>1</td><td>2</td><td>0</td></tr>
+              <tr><td>Military Manoeuvres</td><td>195</td><td>78</td><td>97</td><td>12</td><td>6</td><td>2</td><td>0</td></tr>
+              <tr><td>Strategic Planning and Intelligence</td><td>216</td><td>113</td><td>79</td><td>13</td><td>7</td><td>4</td><td>0</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>
+            Category labels follow the codebook’s dominant-passage-function
+            rule. Translation methods are derived from the supplied term pair:
+            one-word counterparts are coded as literal; idiom-like renderings
+            on a limited documented list as adaptation; five-or-more-word
+            renderings as explicitation; relational formulations such as
+            “makes,” “prevents,” or “is called” as paraphrase; and remaining
+            multiword renderings as free translation. Omission would require an
+            empty English counterpart, so it has zero observed records. The
+            project was not randomly sampled, so no random seed or sampling
+            inference is claimed.
+          </p>
+          <p>
+            Translation purpose is then assigned through an explicit crosswalk:
+            literal renderings are associated with terminological precision;
+            explicitation, adaptation, and omission with reader-oriented
+            clarification; free and paraphrased renderings in the strategic
+            category with strategic explanation; and free or paraphrased
+            renderings elsewhere with operational guidance. These are
+            interpretive categories for analysis, not facts reported by the
+            translator.
+          </p>
+          <p>
+            The change log is documented on the
+            <a href="./codebook.html">Codebook</a>. It records category
+            decisions, boundary rules, profile construction, and the removal of
+            repeated or over-segmented alignments; unavailable historical
+            counts remain explicitly unavailable.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="analysis">
+        <div class="document-section-heading">
+          <span class="document-section-number">06</span>
+          <div><h2>Analysis</h2></div>
+        </div>
+
+        <div class="analysis-metric-grid">
+          <div class="analysis-metric"><strong>266</strong><span>literal renderings, the largest method group</span></div>
+          <div class="analysis-metric"><strong>222</strong><span>free renderings across the four categories</span></div>
+          <div class="analysis-metric"><strong>44</strong><span>records associated with reader-oriented clarification</span></div>
+        </div>
+
+        <div class="visual-note">
+          <h3>Hierarchical Treemap</h3>
+          <p>
+            This view answers RQ1. The four category blocks are subdivided by
+            purpose. Terminological precision accounts for 49 of 84 offensive
+            records, 26 of 52 defensive records, 78 of 195 manoeuvre records,
+            and 113 of 216 strategic records. Operational guidance is largest
+            in Military Manoeuvres (103 records), while strategic explanation is
+            exclusive to Strategic Planning and Intelligence in the current
+            crosswalk (86 records).
+          </p>
+        </div>
+
+        <div class="visual-note">
+          <h3>Three-Layer Sankey Diagram</h3>
+          <p>
+            This view answers RQ2. Literal and free translation are the two
+            dominant paths in every category. Free translation is especially
+            prominent in Military Manoeuvres (97 records) and Strategic
+            Planning and Intelligence (79). Explicitation is more frequent in
+            those same categories (12 and 13 records). Adaptation is rare (10
+            records in total), and no term-level omission is observable.
+          </p>
+        </div>
+
+        <div class="visual-note">
+          <h3>Interactive Network Graph</h3>
+          <p>
+            This view answers RQ3 by placing a Chinese keyword at the centre,
+            surrounding it with the English renderings recorded for that
+            keyword, and adding other Chinese terms that reuse those
+            renderings. <strong>勝</strong> has nine recorded English forms,
+            including <em>conquer</em>, <em>victory</em>, and
+            <em>predominant</em>. Conversely, <strong>attack</strong> links six
+            Chinese terms: 伐兵, 可擊, 善攻, 擊, 攻, and 覆.
+          </p>
+        </div>
+
+        <div class="visual-note">
+          <h3>Bilingual KWIC</h3>
+          <p>
+            This view answers RQ3 at the level of context. After selecting a
+            term in any visualization, the aligned Chinese sentence and Giles’s
+            corresponding translation can be read side by side, with a direct
+            link to the ctext passage. The KWIC view is therefore the check
+            against context that prevents a network edge or frequency count
+            from becoming an isolated claim.
+          </p>
+        </div>
+
+        <div class="prose-column">
+          <h3>A Skopos interpretation</h3>
+          <p>
+            The distribution is compatible with a translation that combines
+            terminological stability with contextual explanation. Literal
+            renderings form the largest single method group, but free
+            translation is substantial and explanatory renderings cluster in
+            the strategic and manoeuvre material. This combination supports a
+            nuanced Skopos interpretation: a compact English equivalent is often
+            sufficient, while unfamiliar actions and strategic relations
+            sometimes require expansion.
+          </p>
+          <p>
+            The purpose labels must remain analytical rather than
+            biographical. They describe what a rendering appears to do for an
+            English reader; they do not prove a documented translation brief or
+            a single conscious strategy.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="conclusion">
+        <div class="document-section-heading">
+          <span class="document-section-number">07</span>
+          <div><h2>Conclusion</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The corpus shows that Giles’s methods vary with military context.
+            Literal equivalence dominates numerically, but the three-layer
+            Sankey also reveals extensive free translation and smaller,
+            concentrated uses of explicitation and adaptation. The treemap
+            connects these methods to purposes, while the network and KWIC
+            retain the lexical and sentential evidence behind each
+            interpretation.
+          </p>
+          <p>
+            The defensible conclusion is that Giles’s translation supports a
+            plural Skopos interpretation combining terminological precision,
+            operational guidance, strategic explanation, and reader-oriented
+            clarification. The weaker claim that the corpus proves his
+            intention is not supported.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="reflection">
+        <div class="document-section-heading">
+          <span class="document-section-number">08</span>
+          <div><h2>Reflection</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The most important lesson was methodological rather than
+            technical. A repeated or loosely aligned term pair can look
+            plausible in a list while still misrepresenting the source
+            sentence. Manual review exposed over-segmented mappings, including
+            cases where one character in one sentence had generated several
+            competing translations. The final rule is stricter: each extracted
+            pair must be traceable to a specific lexical position and aligned
+            passage.
+          </p>
+          <p>
+            A second limitation concerns the derived method and purpose codes.
+            They make the analysis reproducible and inspectable, but a phrase
+            boundary or relational cue cannot fully determine translation
+            method. A future version should independently double-code a sample,
+            test agreement, retain passage-level human review, and compare
+            Giles with another historically situated translation.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">REF</span>
+          <div><h2>Selected sources</h2></div>
+        </div>
+        <div class="prose-column">
+          <ul class="report-citation-list">
+            <li>Nord, Christiane. <cite>Translating as a Purposeful Activity: Functionalist Approaches Explained</cite>. 2nd ed. London: Routledge, 2018.</li>
+            <li>Reiss, Katharina, and Hans J. Vermeer. <cite>Grundlegung einer allgemeinen Translationstheorie</cite>. Tübingen: Niemeyer, 1984.</li>
+            <li>Vermeer, Hans J. “Skopos and Commission in Translational Action.” In <cite>The Translation Studies Reader</cite>, edited by Lawrence Venuti, 221–232. London: Routledge, 2000.</li>
+            <li>Sun Tzu. <cite>The Art of War</cite>. Translated by Lionel Giles. Chinese Text Project, <a href="https://ctext.org/art-of-war" target="_blank" rel="noreferrer">ctext.org/art-of-war</a>.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div data-lang-content="zh-Hant" hidden>
+      <nav class="report-toc" aria-label="報告章節">
+        <a href="#zh-origin">研究緣起</a>
+        <a href="#zh-background">研究背景</a>
+        <a href="#zh-gap">研究缺口</a>
+        <a href="#zh-questions">研究問題</a>
+        <a href="#zh-method">研究方法</a>
+        <a href="#zh-analysis">分析</a>
+        <a href="#zh-conclusion">結論</a>
+        <a href="#zh-reflection">反思</a>
+      </nav>
+
+      <section class="document-section report-section" id="zh-origin">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div><h2>研究緣起</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            本計畫始於一個具體問題：Lionel Giles 如何把凝練的中文軍事詞語，轉化為一般英文讀者可以理解的譯文？為此，我以中國哲學書電子化計劃的《孫子兵法》段落建立雙語語料。每條記錄保留中文詞語、英文翻譯、中文原句、Giles 譯句、研究分類、人工核對狀態，以及實際段落的網址。
+          </p>
+          <p>
+            網站呈現 547 條非空記錄。這是由研究者整理與校訂的語料，而非二十世紀初譯本的機率樣本。計畫期間曾修正重複及錯位對應；準確的歷史修正數量沒有保存，因此本報告不作虛構估算。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-background">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div><h2>研究背景</h2></div>
+        </div>
+        <div class="doc-grid">
+          <article class="doc-panel">
+            <h3>目的論</h3>
+            <p>
+              目的論把翻譯視為有目的的跨文化行動。Vermeer 的目的準則追問譯文要為目標讀者完成什麼；Reiss 與 Vermeer 連結文本功能；Nord 進一步強調翻譯委託與忠誠。這些概念可用來比較詞彙選擇，但不表示研究者可以直接還原 Giles 的私人意圖。
+            </p>
+          </article>
+          <article class="doc-panel">
+            <h3>翻譯方法作為分析代碼</h3>
+            <p>
+              語料只有中英詞項，沒有原生的 <code>translation_method</code> 欄位。因此這裡的六種方法是由研究者依詞項形式制訂的透明代碼，用來支持比較；並不表示 Giles 曾自行命名或明確遵循這些程序。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-gap">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div><h2>研究缺口</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            關於 Giles 的討論經常引用熟知段落，或概括其維多利亞時代的可讀性。較難直接查驗的是：一個能顯示中英上下文、區分四類軍事功能，並讓讀者追蹤一對多及多對一翻譯關係的詞項層次介面。
+          </p>
+          <p>
+            因此，本計畫處理一個較窄而可驗證的缺口：建立開放、靜態的互動網站，讓分類條件下的譯法可以被搜尋、比較，並回到具體 ctext 段落核對。本文不宣稱此前完全沒有相關研究。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-questions">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div><h2>研究問題</h2></div>
+        </div>
+        <div class="report-question-grid">
+          <article class="report-question"><span>RQ1</span><p>Giles 的英譯在四個分類中反映出哪些翻譯目的？</p></article>
+          <article class="report-question"><span>RQ2</span><p>Giles 如何在四類軍事語境中運用不同的翻譯策略？</p></article>
+          <article class="report-question"><span>RQ3</span><p>Giles 的詞彙選擇如何隨軍事語境變化，而這些選擇如何服務譯文的預期目的？</p></article>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-method">
+        <div class="document-section-heading">
+          <span class="document-section-number">05</span>
+          <div><h2>研究方法</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            本研究直接使用 <code>data/corpus.json</code> 中的 547 條記錄，沒有在檔案之外補造譯文或例證。語料含 424 個不同中文詞語與 514 個不同英文詞語；62 條標記為 <code>human_checked = Yes</code>。空白欄位在網站中顯示為未核對，不會被推定為已核對。
+          </p>
+          <div class="report-table-wrap">
+          <table class="report-table">
+            <thead><tr><th>分類</th><th>條目</th><th>直譯</th><th>意譯</th><th>顯化</th><th>釋義</th><th>改寫</th><th>省略</th></tr></thead>
+            <tbody>
+              <tr><td>攻勢作戰</td><td>84</td><td>49</td><td>27</td><td>5</td><td>1</td><td>2</td><td>0</td></tr>
+              <tr><td>防禦作戰</td><td>52</td><td>26</td><td>19</td><td>4</td><td>1</td><td>2</td><td>0</td></tr>
+              <tr><td>軍事機動</td><td>195</td><td>78</td><td>97</td><td>12</td><td>6</td><td>2</td><td>0</td></tr>
+              <tr><td>戰略籌劃與情報</td><td>216</td><td>113</td><td>79</td><td>13</td><td>7</td><td>4</td><td>0</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>
+            分類依 Codebook 的「段落主要功能」規則。翻譯方法由中英詞項推導：單詞對應為直譯；文件列明且具習語特徵的表達為改寫；五個詞以上為顯化；含 “makes”、“prevents” 或 “is called” 等關係表述者為釋義；其餘多詞表達為意譯。省略需要英文對應為空，因此目前觀察值為零。本研究不是隨機抽樣，不宣稱種子或統計推論。
+          </p>
+          <p>
+            翻譯目的再透過明示的對應表指派：直譯連結「術語精確」；顯化、改寫與省略連結「讀者導向澄清」；戰略分類中的意譯與釋義連結「戰略說明」；其餘意譯與釋義連結「行動指引」。這些是分析用的解釋性分類，不是譯者自述。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-analysis">
+        <div class="document-section-heading">
+          <span class="document-section-number">06</span>
+          <div><h2>分析</h2></div>
+        </div>
+        <div class="analysis-metric-grid">
+          <div class="analysis-metric"><strong>266</strong><span>直譯，數量最大的方法組</span></div>
+          <div class="analysis-metric"><strong>222</strong><span>四類語境中的意譯記錄</span></div>
+          <div class="analysis-metric"><strong>44</strong><span>與讀者導向澄清相關的記錄</span></div>
+        </div>
+
+        <div class="visual-note">
+          <h3>階層樹狀圖</h3>
+          <p>
+            此圖回應 RQ1。四個分類方塊再依翻譯目的細分。術語精確在攻勢 84 條中占 49 條、防禦 52 條中占 26 條、軍事機動 195 條中占 78 條、戰略 216 條中占 113 條。行動指引在軍事機動中最多，共 103 條；戰略說明則依目前對應表只出現於戰略籌劃與情報，共 86 條。
+          </p>
+        </div>
+        <div class="visual-note">
+          <h3>三層 Sankey 圖</h3>
+          <p>
+            此圖回應 RQ2。直譯與意譯在每個分類中都是主要路徑。意譯在軍事機動（97 條）與戰略籌劃與情報（79 條）尤其明顯；顯化也集中於這兩類（12 與 13 條）。改寫總共只有 10 條，詞項層的省略則沒有可觀察記錄。
+          </p>
+        </div>
+        <div class="visual-note">
+          <h3>互動關係網絡</h3>
+          <p>
+            此圖回應 RQ3：以中文關鍵詞為中心，連接語料中實際出現的英譯，再顯示共用這些英譯的其他中文詞。「勝」有九種英文形式，包括 <em>conquer</em>、<em>victory</em> 與 <em>predominant</em>；反向查看 <strong>attack</strong>，則連結伐兵、可擊、善攻、擊、攻與覆六個中文詞。
+          </p>
+        </div>
+        <div class="visual-note">
+          <h3>雙語關鍵詞語境</h3>
+          <p>
+            此圖在語境層次回應 RQ3。從任一圖形選取詞語後，可以並讀中文原句與 Giles 對應譯句，並直接前往 ctext 段落。KWIC 是防止網絡連線或頻率數字脫離原文的核對機制。
+          </p>
+        </div>
+        <div class="prose-column">
+          <h3>目的論解讀</h3>
+          <p>
+            分布結果顯示，譯文同時維持術語穩定與語境說明：直譯是最大的單一方法組，但意譯數量也相當可觀，顯化則集中於戰略與軍事機動材料。這種組合支持較細緻的目的論解讀：簡潔英文對應往往足夠，而不熟悉的行動與戰略關係有時需要展開。
+          </p>
+          <p>
+            因此，目的標籤必須維持分析性質，而非傳記推斷。它們描述譯文似乎為英文讀者完成了什麼，不能證明存在文獻化翻譯委託或單一自覺策略。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-conclusion">
+        <div class="document-section-heading">
+          <span class="document-section-number">07</span>
+          <div><h2>結論</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            語料顯示 Giles 的翻譯方法會隨軍事語境變化。直譯在數量上占優，但三層 Sankey 也顯示大量意譯，以及集中出現的顯化與少量改寫。樹狀圖把方法連結至目的；網絡與 KWIC 則保留支持每個解釋的詞項與句子證據。
+          </p>
+          <p>
+            可成立的結論是：Giles 的翻譯支持一種多元目的論解讀，結合術語精確、行動指引、戰略說明與讀者導向澄清。若宣稱語料已證明其翻譯意圖，則超出目前證據。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section report-section" id="zh-reflection">
+        <div class="document-section-heading">
+          <span class="document-section-number">08</span>
+          <div><h2>反思</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            最重要的學習是方法論，而非技術。一條重複或鬆散的詞項對應在清單中可能看似合理，卻未必忠於原句。人工核對發現過度切分的對應，包括同一句中的同一字被拆成多個互相競爭的譯法。最終規則更嚴格：每個抽取項都必須能追溯到特定詞位及對齊段落。
+          </p>
+          <p>
+            第二項限制是方法與目的均由詞項形式推導。它使分析透明可重現，但詞組邊界或關係標記無法完全決定翻譯方法。未來版本應對樣本進行獨立雙重編碼、檢驗一致性、保留段落層次的人工核驗，並以相同程序比較另一位歷史語境中的譯者。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">REF</span>
+          <div><h2>主要資料與理論來源</h2></div>
+        </div>
+        <div class="prose-column">
+          <ul class="report-citation-list">
+            <li>Nord, Christiane. <cite>Translating as a Purposeful Activity: Functionalist Approaches Explained</cite>. 2nd ed. London: Routledge, 2018.</li>
+            <li>Reiss, Katharina, and Hans J. Vermeer. <cite>Grundlegung einer allgemeinen Translationstheorie</cite>. Tübingen: Niemeyer, 1984.</li>
+            <li>Vermeer, Hans J. “Skopos and Commission in Translational Action.” In <cite>The Translation Studies Reader</cite>, edited by Lawrence Venuti, 221–232. London: Routledge, 2000.</li>
+            <li>Sun Tzu. <cite>The Art of War</cite>. Translated by Lionel Giles. Chinese Text Project, <a href="https://ctext.org/art-of-war" target="_blank" rel="noreferrer">ctext.org/art-of-war</a>.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerSource">Chinese source text and Lionel Giles translation: Chinese Text Project.</p>
+    <p><a href="https://github.com/SunJiao2004/Sun-Tzu-Corpus" target="_blank" rel="noreferrer" data-i18n="githubRepo">GitHub repository</a></p>
+  </footer>
+</body>
+</html>

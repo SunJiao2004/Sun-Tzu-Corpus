@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI use declaration for the Art of War bilingual corpus project.">
+  <title>AI Use Declaration | The Art of War Bilingual Corpus</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-skopos4">
+  <script type="module" src="./assets/app.js?v=20261210-skopos4"></script>
+</head>
+<body data-page="document" data-title-key="aiTitle">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="./index.html" aria-label="The Art of War corpus home" data-i18n-aria-label="brandHome">
+      <span class="seal" aria-hidden="true">孫</span>
+      <span>
+        <strong data-i18n="brandTitle">The Art of War</strong>
+        <small data-i18n="brandSubtitle">Bilingual Corpus</small>
+      </span>
+    </a>
+    <nav aria-label="Primary navigation" data-i18n-aria-label="primaryNav">
+      <a href="./index.html" data-i18n="navOverview">Overview</a>
+      <a href="./search.html" data-i18n="navExplore">Explore corpus</a>
+      <a href="./codebook.html" data-i18n="navCodebook">Codebook</a>
+      <a href="./report.html" data-i18n="navReport">Learning Report</a>
+      <a href="./ai-use.html" aria-current="page" data-i18n="navAi">AI Use Declaration</a>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh-Hant">繁中</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="document-main">
+    <section class="document-hero">
+      <div>
+        <p class="document-kicker" data-i18n="aiHeroKicker">Responsible use</p>
+        <h1 class="document-title" data-i18n="aiHeroTitle">AI Use Declaration</h1>
+        <p class="document-lede" data-i18n="aiHeroLede">
+          This statement records the generative AI tools used in the project,
+          the work they assisted, the limits of that assistance, and the
+          corrections made through human review.
+        </p>
+      </div>
+      <div class="document-facts" aria-label="Declaration facts">
+        <div class="document-fact"><strong>OpenAI Codex</strong><span data-i18n="factPrimaryTool">primary generative AI tool</span></div>
+        <div class="document-fact"><strong>GPT-5</strong><span data-i18n="factModel">model identified for this work</span></div>
+        <div class="document-fact"><strong data-i18n="humanReviewTitle">Human review</strong><span data-i18n="factHumanReview">required for corpus claims</span></div>
+      </div>
+    </section>
+
+    <div data-lang-content="en">
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div><h2>Tools and scope</h2></div>
+        </div>
+        <table class="declaration-table">
+          <tbody>
+            <tr>
+              <th>Generative AI tool</th>
+              <td>OpenAI Codex, identified in this project record as GPT-5.</td>
+            </tr>
+            <tr>
+              <th>Project use</th>
+              <td>Corpus extraction and cleanup support, source-link tracing, coding assistance, static website construction, visualization implementation, bilingual drafting, and consistency checks.</td>
+            </tr>
+            <tr>
+              <th>Not delegated</th>
+              <td>Final topic judgement, category decisions, acceptance of corpus entries, and responsibility for the submitted claims remain with the author.</td>
+            </tr>
+            <tr>
+              <th>External data sent for the site</th>
+              <td>None. The published site reads its local JSON corpus and performs search and filtering in the browser.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div><h2>What the AI assisted with</h2></div>
+        </div>
+        <div class="doc-grid">
+          <article class="doc-panel">
+            <h3>Corpus construction</h3>
+            <p>Assisting with extraction from aligned passages, proposing term pairs, locating specific Chinese Text Project URLs, removing duplicate candidates, and checking that combinations shown on the site occur in <code>corpus.json</code>.</p>
+          </article>
+          <article class="doc-panel">
+            <h3>Coding support</h3>
+            <p>Suggesting category assignments under the four supplied research labels and drafting decision rules. Category meaning was repeatedly reviewed and corrected by the author.</p>
+          </article>
+          <article class="doc-panel">
+            <h3>Website and visual analysis</h3>
+            <p>Writing the static HTML, CSS, and JavaScript; constructing the hierarchical purpose treemap, three-layer Sankey diagram, interactive translation network, bilingual KWIC, derived method/purpose filters, URL state, CSV export, and automated tests.</p>
+          </article>
+          <article class="doc-panel">
+            <h3>Drafting</h3>
+            <p>Producing bilingual drafts of the codebook, learning report, and this declaration. Numerical statements were recomputed from the supplied corpus before being included.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div><h2>Representative prompt</h2></div>
+        </div>
+        <blockquote class="declaration-quote">
+          <p>“From the aligned Chinese passage and Lionel Giles English translation, extract only the Chinese term and the specific English wording that translates it in this occurrence. Do not create several translations for one lexical position. Include the passage URL and do not invent a pair that is not present.”</p>
+          <footer>Example prompt reconstructed to describe the final extraction requirement.</footer>
+        </blockquote>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div><h2>Known error and correction</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            An earlier extraction pipeline over-segmented sentences. In the
+            repeated sentence beginning “不知山林、險阻、沮澤之形者，不能行軍,”
+            the character 行 was split into several different English mappings
+            even though the duplicates came from the same source occurrence.
+            The author identified this as an invalid one-to-many presentation.
+          </p>
+          <p>
+            The project rule was then tightened: one source occurrence yields
+            one entry at the relevant lexical position, and a Chinese term may
+            have several entries only when those entries come from different
+            source occurrences and are supported by their aligned translations.
+            The exact number of rows affected by every historical cleanup was
+            not recorded, so no number is invented.
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">05</span>
+          <div><h2>Human responsibility</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            The author manually checked and revised corpus records, challenged
+            implausible alignments, made final category judgements, and reviewed
+            the study’s scope and claims. The <code>human_checked</code> field
+            distinguishes entries explicitly reviewed as <code>Yes</code>; other
+            entries are not presented as verified.
+          </p>
+          <p>
+            Generative AI can produce fluent but incorrect alignments,
+            overconfident interpretations, or invented counts. The website
+            therefore keeps every displayed pair traceable to the local corpus
+            and provides ctext links for contextual checking. The author remains
+            accountable for the final submission.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <div data-lang-content="zh-Hant" hidden>
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">01</span>
+          <div><h2>工具與使用範圍</h2></div>
+        </div>
+        <table class="declaration-table">
+          <tbody>
+            <tr><th>生成式 AI 工具</th><td>OpenAI Codex；本案工作記錄將其模型標示為 GPT-5。</td></tr>
+            <tr><th>專案用途</th><td>協助語料抽取與清理、來源網址追蹤、分類輔助、靜態網站建置、互動圖表實作、雙語草稿及一致性檢查。</td></tr>
+            <tr><th>未外包的工作</th><td>最終研究主題、分類判斷、語料條目採納與所有提交論述的責任，均由作者承擔。</td></tr>
+            <tr><th>網站的外部資料傳送</th><td>無。網站只讀取本地 JSON 語料，搜尋與篩選均在瀏覽器中完成。</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">02</span>
+          <div><h2>AI 協助的具體工作</h2></div>
+        </div>
+        <div class="doc-grid">
+          <article class="doc-panel"><h3>語料建置</h3><p>協助從對齊段落抽取、提出詞項配對、定位中國哲學書電子化計劃的具體網址、移除重複候選，並核對網站所示組合確實存在於 <code>corpus.json</code>。</p></article>
+          <article class="doc-panel"><h3>分類輔助</h3><p>依四個既定研究分類提出初步歸類與判斷規則；分類含義經作者多次審閱及修正。</p></article>
+          <article class="doc-panel"><h3>網站與視覺分析</h3><p>編寫靜態 HTML、CSS 與 JavaScript；建立翻譯目的樹狀圖、三層 Sankey 圖、互動翻譯網絡、雙語 KWIC、推導方法／目的篩選、網址狀態、CSV 匯出及自動測試。</p></article>
+          <article class="doc-panel"><h3>文字草擬</h3><p>產出 Codebook、學習報告與本聲明的雙語草稿；所有數字均在寫入前依語料重新計算。</p></article>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">03</span>
+          <div><h2>代表性提示語</h2></div>
+        </div>
+        <blockquote class="declaration-quote">
+          <p>「從對齊的中文段落與 Lionel Giles 英譯中，只抽取該次出現所對應的中文詞語與特定英文措辭。不得為同一詞位創造多個譯法；須附段落網址，且不得虛構語料中不存在的配對。」</p>
+          <footer>此提示語依最終抽取要求重構，用於說明工作原則。</footer>
+        </blockquote>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">04</span>
+          <div><h2>已知錯誤與修正</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            早期抽取流程曾過度切分句子。在「不知山林、險阻、沮澤之形者，不能行軍」這類重複句出現時，「行」被拆成多個不同英譯，即使它們來自同一原文位置。作者辨識出這種一對多呈現不成立。
+          </p>
+          <p>
+            其後專案規則改為：同一原文位置只產生一條記錄；一個中文詞只有在不同原文出現、且有對應譯文支持時，才可有多條記錄。所有歷史清理所影響的準確行數沒有保存，因此不作虛構估算。
+          </p>
+        </div>
+      </section>
+
+      <section class="document-section">
+        <div class="document-section-heading">
+          <span class="document-section-number">05</span>
+          <div><h2>人工責任</h2></div>
+        </div>
+        <div class="prose-column">
+          <p>
+            作者人工核對並修訂語料記錄、質疑不合理對齊、作出最終分類判斷，並審閱研究範圍與論述。<code>human_checked</code> 欄位只把明確核對為 <code>Yes</code> 的條目標為已核對，其餘條目不會被網站呈現為已驗證。
+          </p>
+          <p>
+            生成式 AI 可能產生流暢但不正確的對齊、過度自信的解釋或虛構數字。因此，網站保留每條詞項與本地語料的追溯關係，並提供 ctext 網址供上下文核對；最終提交的責任仍由作者承擔。
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerSource">Chinese source text and Lionel Giles translation: Chinese Text Project.</p>
+    <p><a href="https://github.com/SunJiao2004/Sun-Tzu-Corpus" target="_blank" rel="noreferrer" data-i18n="githubRepo">GitHub repository</a></p>
+  </footer>
+</body>
+</html>

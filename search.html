@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search and visualize The Art of War bilingual corpus.">
+  <title>Explore | The Art of War Bilingual Corpus</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-skopos4">
+  <script type="module" src="./assets/app.js?v=20261210-skopos4"></script>
+</head>
+<body data-page="search">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="./index.html" aria-label="The Art of War corpus home" data-i18n-aria-label="brandHome">
+      <span class="seal" aria-hidden="true">孫</span>
+      <span>
+        <strong data-i18n="brandTitle">The Art of War</strong>
+        <small data-i18n="brandSubtitle">Bilingual Corpus</small>
+      </span>
+    </a>
+    <nav aria-label="Primary navigation" data-i18n-aria-label="primaryNav">
+      <a href="./index.html" data-i18n="navOverview">Overview</a>
+      <a href="./search.html" aria-current="page" data-i18n="navExplore">Explore corpus</a>
+      <a href="./codebook.html" data-i18n="navCodebook">Codebook</a>
+      <a href="./report.html" data-i18n="navReport">Learning Report</a>
+      <a href="./ai-use.html" data-i18n="navAi">AI Use Declaration</a>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh-Hant">繁中</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="explore-main">
+    <section class="explore-header">
+      <div>
+        <p class="eyebrow" data-i18n="explorerEyebrow">Corpus explorer</p>
+        <h1 data-i18n="explorerTitle">Search every Chinese term, English translation, and source passage.</h1>
+      </div>
+      <div class="explore-intro-group">
+        <p class="explore-intro" data-i18n="explorerIntro">
+          All views use the same filtered records. Click a term in any
+          visualization to search it; the filters, selected term, graph density,
+          and selected KWIC term remain in the URL.
+        </p>
+        <p class="explore-code-note" data-i18n="derivedCodeNote">
+          Translation methods and purposes are documented analytical codes
+          derived from the existing Chinese–English term pairs.
+        </p>
+      </div>
+    </section>
+
+    <section class="filter-panel" aria-labelledby="filter-heading">
+      <h2 class="sr-only" id="filter-heading" data-i18n="searchFilters">Search and filters</h2>
+      <div class="search-field">
+        <label for="corpus-search" data-i18n="searchLabel">Search the corpus</label>
+        <div class="search-input-wrap">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="m16 16 4 4"></path>
+          </svg>
+          <input
+            id="corpus-search"
+            type="search"
+            autocomplete="off"
+            placeholder="Search 攻, victory, terrain…"
+            data-i18n-placeholder="searchPlaceholder"
+          >
+        </div>
+      </div>
+      <div class="filter-field">
+        <label for="category-filter" data-i18n="category">Category</label>
+        <select id="category-filter">
+          <option value="all" data-i18n="allCategories">All categories</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="checked-filter" data-i18n="humanChecked">Human checked</label>
+        <select id="checked-filter">
+          <option value="all" data-i18n="allRecords">All records</option>
+          <option value="yes" data-i18n="checked">Checked</option>
+          <option value="no" data-i18n="notChecked">Not checked</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="profile-filter" data-i18n="renderingProfile">Rendering profile</label>
+        <select id="profile-filter">
+          <option value="all" data-i18n="allProfiles">All rendering profiles</option>
+          <option value="direct" data-i18n="directRendering">Direct: 1 word</option>
+          <option value="expanded" data-i18n="expandedRendering">Expanded: 2-4 words</option>
+          <option value="explanatory" data-i18n="explanatoryRendering">Explanatory: 5+ words</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="method-filter" data-i18n="translationMethod">Translation method</label>
+        <select id="method-filter">
+          <option value="all" data-i18n="allMethods">All translation methods</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="purpose-filter" data-i18n="translationPurpose">Translation purpose</label>
+        <select id="purpose-filter">
+          <option value="all" data-i18n="allPurposes">All translation purposes</option>
+        </select>
+      </div>
+      <button class="button button-secondary" id="clear-filters" type="button" data-i18n="reset">Reset</button>
+    </section>
+
+    <section class="result-summary" aria-live="polite">
+      <div>
+        <p class="eyebrow" data-i18n="currentView">Current view</p>
+        <h2 id="result-heading" data-i18n="loadingCorpusShort">Loading corpus…</h2>
+      </div>
+      <div class="summary-metrics" id="summary-metrics"></div>
+    </section>
+
+    <div class="empty-state" id="global-empty" hidden>
+      <strong data-i18n="noResultsTitle">No entries match this view.</strong>
+      <p data-i18n="noResultsDescription">Try a broader keyword or reset one of the filters.</p>
+      <button class="text-button" id="empty-reset" type="button" data-i18n="clearSearchFilters">Clear search and filters</button>
+    </div>
+
+    <section class="visual-grid" aria-label="Corpus visualizations">
+      <article class="viz-card network-card">
+        <header class="viz-header">
+          <div>
+            <p class="viz-type">RQ3 · <span data-i18n="relational">Relational</span></p>
+            <h2 data-i18n="networkTitle">Interactive translation network</h2>
+            <p class="caption" data-i18n="networkCaption">How do Giles’s lexical choices vary across military contexts, and how do shared Chinese-to-English links contribute to the translation’s purposes?</p>
+          </div>
+          <span class="viz-badge" id="network-count">0 links</span>
+        </header>
+        <div class="viz-controls network-controls">
+          <label for="network-top">
+            <span data-i18n="linkedChineseTerms">Linked Chinese terms</span> <output id="network-top-output">24</output>
+          </label>
+          <input id="network-top" type="range" min="0" max="48" step="4">
+          <label class="network-checkbox" for="network-shared">
+            <input id="network-shared" type="checkbox">
+            <span data-i18n="includeSharedTerms">Include terms linked by shared translations</span>
+          </label>
+          <div class="zoom-controls" aria-label="Network zoom controls" data-i18n-aria-label="zoomControls">
+            <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+            <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+            <button type="button" data-zoom="reset" data-i18n="reset">Reset</button>
+          </div>
+        </div>
+        <div class="viz-canvas network-wrap">
+          <svg id="translation-network" role="img" aria-label="Interactive network of Chinese terms and English translations" data-i18n-aria-label="networkAria"></svg>
+          <p class="interaction-note" data-i18n="networkHelp">Scroll to zoom · drag the background to pan · drag a node to pin · double-click a node to unpin. Every node and link comes from exact term pairs in the corpus.</p>
+        </div>
+      </article>
+
+      <article class="viz-card purpose-treemap-card">
+        <header class="viz-header">
+          <div>
+            <p class="viz-type">RQ1 · <span data-i18n="hierarchical">Hierarchical</span></p>
+            <h2 data-i18n="treemapTitle">Military categories by translation purpose</h2>
+            <p class="caption" data-i18n="treemapCaption">What translation purposes are reflected in Giles’s translation across the four categories?</p>
+          </div>
+        </header>
+        <div class="viz-canvas">
+          <svg id="purpose-treemap" role="img" aria-label="Hierarchical treemap of four military categories subdivided by translation purpose" data-i18n-aria-label="treemapAria"></svg>
+        </div>
+      </article>
+
+      <article class="viz-card sankey-card">
+        <header class="viz-header">
+          <div>
+            <p class="viz-type">RQ2 · <span data-i18n="relationalFlow">Relational flow</span></p>
+            <h2 data-i18n="sankeyTitle">Category → method → purpose</h2>
+            <p class="caption" data-i18n="sankeyCaption">How does Giles employ different translation strategies across the four military categories?</p>
+          </div>
+        </header>
+        <div class="viz-canvas">
+          <svg id="translation-sankey" role="img" aria-label="Three-layer Sankey diagram from military categories through translation methods to translation purposes" data-i18n-aria-label="sankeyAria"></svg>
+        </div>
+        <div id="method-catalog" class="method-catalog" aria-live="polite"></div>
+      </article>
+
+      <article class="viz-card kwic-card">
+        <header class="viz-header">
+          <div>
+            <p class="viz-type">RQ3 · <span data-i18n="lexical">Lexical</span></p>
+            <h2 data-i18n="kwicTitle">Bilingual KWIC</h2>
+            <p class="caption" data-i18n="kwicCaption">How is a selected Chinese term used in its Chinese sentence and the corresponding Giles translation?</p>
+          </div>
+        </header>
+        <div class="viz-controls">
+          <label for="kwic-term" data-i18n="termContext">Term in context</label>
+          <select id="kwic-term"></select>
+        </div>
+        <div id="kwic-output" class="kwic-output" aria-live="polite"></div>
+      </article>
+    </section>
+
+    <section class="table-section" aria-labelledby="table-heading">
+      <div class="table-heading-row">
+        <div>
+          <p class="eyebrow" data-i18n="tabularView">Tabular view</p>
+          <h2 id="table-heading" data-i18n="tableTitle">Filtered corpus entries</h2>
+          <p class="caption" data-i18n="tableCaption">Which records match the current search and filters, and how do their source fields compare?</p>
+        </div>
+        <div class="table-actions">
+          <label for="page-size" data-i18n="rows">Rows</label>
+          <select id="page-size">
+            <option value="25">25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+          <button class="button button-secondary" id="export-csv" type="button" data-i18n="exportCsv">Export filtered CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="corpus-table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button type="button" id="prev-page" data-i18n="previous">Previous</button>
+        <span id="page-status">Page 1</span>
+        <button type="button" id="next-page" data-i18n="next">Next</button>
+      </div>
+    </section>
+
+    <section class="data-note">
+      <h2 data-i18n="dataNote">Data note</h2>
+      <p id="completeness-note"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerSource">Chinese source text and Lionel Giles translation: Chinese Text Project.</p>
+    <p data-i18n="footerUrlState">Filters and selections are stored in this page’s URL.</p>
+    <p><a href="https://github.com/SunJiao2004/Sun-Tzu-Corpus" target="_blank" rel="noreferrer" data-i18n="githubRepo">GitHub repository</a></p>
+  </footer>
+
+  <noscript>
+    <div class="noscript" data-i18n="noscript">This explorer requires JavaScript to load and filter the local corpus.</div>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A static bilingual explorer for terms, source passages, and Lionel Giles translations from The Art of War.">
+  <title>The Art of War Bilingual Corpus</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-skopos4">
+  <script type="module" src="./assets/app.js?v=20261210-skopos4"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="./index.html" aria-label="The Art of War corpus home" data-i18n-aria-label="brandHome">
+      <span class="seal" aria-hidden="true">孫</span>
+      <span>
+        <strong data-i18n="brandTitle">The Art of War</strong>
+        <small data-i18n="brandSubtitle">Bilingual Corpus</small>
+      </span>
+    </a>
+    <nav aria-label="Primary navigation" data-i18n-aria-label="primaryNav">
+      <a href="./index.html" aria-current="page" data-i18n="navOverview">Overview</a>
+      <a href="./search.html" data-i18n="navExplore">Explore corpus</a>
+      <a href="./codebook.html" data-i18n="navCodebook">Codebook</a>
+      <a href="./report.html" data-i18n="navReport">Learning Report</a>
+      <a href="./ai-use.html" data-i18n="navAi">AI Use Declaration</a>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh-Hant">繁中</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="researchEyebrow">Skopos theory · bilingual corpus</p>
+        <h1 data-i18n-html="heroTitle">Lionel Giles’s English Translation<br>of <em>The Art of War</em></h1>
+        <p class="hero-lede" data-i18n-html="heroLede">
+          A Skopos-Theoretical Analysis of how four military-functional
+          categories correspond to direct, expanded, and explanatory English
+          renderings in a 547-entry bilingual corpus.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="./search.html" data-i18n="heroExplore">Explore the corpus</a>
+          <a class="button button-secondary" href="./codebook.html" data-i18n="navCodebook">Codebook</a>
+          <a class="button button-secondary" href="./report.html" data-i18n="navReport">Learning Report</a>
+          <a class="text-link" href="#about-data"><span data-i18n="heroAbout">About the data</span> <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="data-status" id="home-data-status" role="status" data-i18n="loadingCorpus">Loading the local corpus…</p>
+      </div>
+      <aside class="hero-panel" aria-label="Corpus summary" data-i18n-aria-label="corpusSummary">
+        <div class="panel-rule"></div>
+        <p class="panel-kicker" data-i18n="panelKicker">Corpus at a glance</p>
+        <div class="hero-stats">
+          <div>
+            <strong id="home-entry-count">—</strong>
+            <span data-i18n="entries">entries</span>
+          </div>
+          <div>
+            <strong id="home-category-count">—</strong>
+            <span data-i18n="categories">categories</span>
+          </div>
+          <div>
+            <strong id="home-checked-count">—</strong>
+            <span data-i18n="humanChecked">human checked</span>
+          </div>
+        </div>
+        <p class="panel-note" data-i18n="panelNote">
+          Chinese source sentences and English translations are linked to their
+          specific Chinese Text Project passages.
+        </p>
+      </aside>
+    </section>
+
+    <section class="section section-categories" aria-labelledby="categories-heading">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="categoriesEyebrow">Research categories</p>
+        <h2 id="categories-heading" data-i18n="categoriesTitle">Four ways to read the corpus</h2>
+        <p data-i18n="categoriesDescription">
+          Every entry follows its assigned research category. The
+          classification is conceptual, not part of speech.
+        </p>
+      </div>
+      <div class="category-grid" id="home-category-grid"></div>
+    </section>
+
+    <section class="section section-features" aria-labelledby="features-heading">
+      <div class="section-heading section-heading-wide">
+        <p class="eyebrow" data-i18n="toolsEyebrow">Exploration tools</p>
+        <h2 id="features-heading" data-i18n="toolsTitle">Search, compare, and follow a term</h2>
+        <p data-i18n="toolsDescription">
+          The explorer uses four complementary views. Filters and a selected
+          term are held in the page URL, so an exact view can be shared.
+        </p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3 data-i18n="homeTreemapTitle">Purpose treemap</h3>
+          <p data-i18n="homeTreemapDescription">Compare the translation purposes visible within each military category, then filter the rest of the site by clicking a tile.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3 data-i18n="homeSankeyTitle">Three-layer Sankey diagram</h3>
+          <p data-i18n="homeSankeyDescription">Follow exact corpus records from military category through translation method to translation purpose, with every band linked to the table.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3 data-i18n="homeNetworkTitle">Interactive translation network</h3>
+          <p data-i18n="homeNetworkDescription">Trace a Chinese keyword to its English renderings and onward to other Chinese terms that reuse the same translation.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">04</span>
+          <h3 data-i18n="homeKwicTitle">Bilingual KWIC</h3>
+          <p data-i18n="homeKwicDescription">Inspect a term in Chinese and English context, with direct links to the corresponding ctext passage.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section featured-section" aria-labelledby="featured-heading">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="featuredEyebrow">From the corpus</p>
+        <h2 id="featured-heading" data-i18n="featuredTitle">Frequently represented Chinese terms</h2>
+        <p data-i18n="featuredDescription">Select a term to open the explorer with search and filters preserved.</p>
+      </div>
+      <div class="term-strip" id="home-featured-terms">
+        <p class="muted" data-i18n="loadingTerms">Loading terms…</p>
+      </div>
+    </section>
+
+    <section class="section data-section" id="about-data" aria-labelledby="about-heading">
+      <div>
+        <p class="eyebrow" data-i18n="sourcesEyebrow">Sources and method</p>
+        <h2 id="about-heading" data-i18n="sourcesTitle">Sourced from the Chinese Text Project</h2>
+      </div>
+      <div class="data-columns">
+        <p data-i18n-html="sourceText">
+          The Chinese source passages and Lionel Giles’s English translations
+          come from <cite>The Art of War</cite> at the
+          <a href="https://ctext.org/art-of-war" target="_blank" rel="noreferrer">Chinese Text Project</a>.
+          Each entry links to the specific ctext passage used.
+        </p>
+        <p data-i18n-html="corpusCount">
+          The final corpus contains <span id="home-completeness-note">547 non-empty records</span>
+          across four research categories. Search covers Chinese terms, English
+          terms, source passages, and translations.
+        </p>
+        <p data-i18n="privacyText">
+          The website reads the corpus from a local JSON file. It does not send
+          corpus text or visitor searches to an external service.
+        </p>
+        <p data-i18n="encodingText">
+          Chinese text is preserved in UTF-8. Human-check status is kept separate
+          from the category classification.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerSource">Chinese source text and Lionel Giles translation: Chinese Text Project.</p>
+    <p data-i18n="footerStatic">Static site · No server-side processing</p>
+    <p><a href="https://github.com/SunJiao2004/Sun-Tzu-Corpus" target="_blank" rel="noreferrer" data-i18n="githubRepo">GitHub repository</a></p>
+  </footer>
+
+  <noscript>
+    <div class="noscript" data-i18n="noscript">This explorer requires JavaScript to load and filter the local corpus.</div>
+  </noscript>
+</body>
+</html>
